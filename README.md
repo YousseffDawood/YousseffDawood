@@ -3,23 +3,23 @@
 I’m **Yousseff Dawood**, a fresh graduate passionate about **backend development**.
 
 ## 🌱 I’m currently learning
-- 💻 Backend development with **Python** and **Node.js**
+- 💻 Backend development with **Python** 
 - 💻 Databases: SQL & NoSQL
 - 💻 RESTful APIs and GraphQL
-- 💻 Cloud & deployment basics (Docker, Heroku, AWS)
+- 💻 Cloud & deployment basics (Docker)
 
 ## ⚡ Skills & Tools
-**Languages:** Python, Node.js, SQL  
-**Databases:** MySQL, MongoDB  
+**Languages:** Python,  SQL  
+**Databases:** MySQL, Postgresql  
 **Tools:** Git, Docker, Postman  
 **Other:** REST APIs, GraphQL, MVC Architecture
 
 <div class="container">
   <ul>
-    <li>Backend development with <strong>Python</strong> and <strong>Node.js</strong></li>
+    <li>Backend development with <strong>Python</strong> 
     <li>Databases: SQL & NoSQL</li>
     <li>RESTful APIs and GraphQL</li>
-    <li>Cloud & deployment basics (Docker, Heroku, AWS)</li>
+    <li>Cloud & deployment basics (Docker)</li>
   </ul>
 
   <h2>💻 Projects & Practice</h2>
@@ -42,9 +42,8 @@ I’m **Yousseff Dawood**, a fresh graduate passionate about **backend developme
   <h2>⚡ Skills & Tools</h2>
   <div class="skills">
     <span>Python</span>
-    <span>Node.js</span>
     <span>SQL</span>
-    <span>MongoDB</span>
+    <span>Postgresql</span>
     <span>Git</span>
     <span>Docker</span>
     <span>Postman</span>
